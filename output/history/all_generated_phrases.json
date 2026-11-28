@@ -30978,7 +30978,28 @@
       "transliteration": "Kul att träffas, jag heter Alex",
       "category": "Introductions",
       "generated_at": "2026-11-28T16:58:14.059136"
+    },
+    {
+      "english": "I love you, family, so much.",
+      "swedish": "Jag älskar er, familj, så mycket.",
+      "transliteration": "Jag älskar er, familj, så myck-et",
+      "category": "Family",
+      "generated_at": "2026-11-28T22:32:51.148990"
+    },
+    {
+      "english": "Where are you, are we ready?",
+      "swedish": "Var är ni, är vi klara?",
+      "transliteration": "Var ä ni, är vi klara",
+      "category": "Family",
+      "generated_at": "2026-11-28T22:32:51.149007"
+    },
+    {
+      "english": "Come here, we’re eating now.",
+      "swedish": "Kom hit, vi äter nu.",
+      "transliteration": "Kom hit, vi äter nu",
+      "category": "Family",
+      "generated_at": "2026-11-28T22:32:51.149009"
     }
   ],
-  "last_updated": "2026-11-28T16:58:14.059138"
+  "last_updated": "2026-11-28T22:32:51.149010"
 }
