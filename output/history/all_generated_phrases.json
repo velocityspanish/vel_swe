@@ -31041,7 +31041,28 @@
       "transliteration": "Det är bara runt hörnet",
       "category": "Directions",
       "generated_at": "2026-11-29T17:00:02.743389"
+    },
+    {
+      "english": "It’s cloudy today, I think.",
+      "swedish": "Det är molnigt idag, tror jag.",
+      "transliteration": "Det är molnigt idag, tror jag.",
+      "category": "Weather",
+      "generated_at": "2026-11-29T22:45:54.919073"
+    },
+    {
+      "english": "Looks like rain is coming.",
+      "swedish": "Det ser ut som att det blir regn.",
+      "transliteration": "Det ser ut som att det blir regn.",
+      "category": "Weather",
+      "generated_at": "2026-11-29T22:45:54.919090"
+    },
+    {
+      "english": "The sun is out, finally!",
+      "swedish": "Solen är framme, äntligen!",
+      "transliteration": "Solen är framme, äntligen!",
+      "category": "Weather",
+      "generated_at": "2026-11-29T22:45:54.919091"
     }
   ],
-  "last_updated": "2026-11-29T17:00:02.743391"
+  "last_updated": "2026-11-29T22:45:54.919093"
 }
