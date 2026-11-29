@@ -30999,7 +30999,28 @@
       "transliteration": "Kom hit, vi äter nu",
       "category": "Family",
       "generated_at": "2026-11-28T22:32:51.149009"
+    },
+    {
+      "english": "Sorry, I didn’t mean it.",
+      "swedish": "Förlåt, jag menade inte så.",
+      "transliteration": "FöRLÅT, ja ME-na-de in-te så.",
+      "category": "Apologizing",
+      "generated_at": "2026-11-29T07:43:13.677936"
+    },
+    {
+      "english": "I’m really sorry about that.",
+      "swedish": "Jag är jätteledsen för det där.",
+      "transliteration": "Ja är JÄt-te-LEDSen för det däR.",
+      "category": "Apologizing",
+      "generated_at": "2026-11-29T07:43:13.677955"
+    },
+    {
+      "english": "Sorry, I’m running late.",
+      "swedish": "Förlåt, jag är sen.",
+      "transliteration": "FöRLÅT, ja är sen.",
+      "category": "Apologizing",
+      "generated_at": "2026-11-29T07:43:13.677957"
     }
   ],
-  "last_updated": "2026-11-28T22:32:51.149010"
+  "last_updated": "2026-11-29T07:43:13.677960"
 }
