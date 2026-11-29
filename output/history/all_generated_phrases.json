@@ -31020,7 +31020,28 @@
       "transliteration": "FöRLÅT, ja är sen.",
       "category": "Apologizing",
       "generated_at": "2026-11-29T07:43:13.677957"
+    },
+    {
+      "english": "Go straight ahead, then turn right.",
+      "swedish": "Gå rakt fram, sen sväng höger.",
+      "transliteration": "Gå rakt fram, sen sväng höger",
+      "category": "Directions",
+      "generated_at": "2026-11-29T17:00:02.743375"
+    },
+    {
+      "english": "Turn left at the next street.",
+      "swedish": "Sväng vänster vid nästa gata.",
+      "transliteration": "Sväng vänster vid nästa gata",
+      "category": "Directions",
+      "generated_at": "2026-11-29T17:00:02.743387"
+    },
+    {
+      "english": "It's just around the corner.",
+      "swedish": "Det är bara runt hörnet.",
+      "transliteration": "Det är bara runt hörnet",
+      "category": "Directions",
+      "generated_at": "2026-11-29T17:00:02.743389"
     }
   ],
-  "last_updated": "2026-11-29T07:43:13.677960"
+  "last_updated": "2026-11-29T17:00:02.743391"
 }
