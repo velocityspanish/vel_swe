@@ -31062,7 +31062,28 @@
       "transliteration": "Solen är framme, äntligen!",
       "category": "Weather",
       "generated_at": "2026-11-29T22:45:54.919091"
+    },
+    {
+      "english": "I’m glad we can just be ourselves.",
+      "swedish": "Jag är glad att vi kan vara oss själva.",
+      "transliteration": "Ya är glad att vi kan vara oss själva",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T08:44:00.058355"
+    },
+    {
+      "english": "You can lean on me, anytime.",
+      "swedish": "Du kan luta dig mot mig, när som helst.",
+      "transliteration": "Du kan luta dig mot mig, när som helst",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T08:44:00.058372"
+    },
+    {
+      "english": "I’m here, even if it’s messy.",
+      "swedish": "Jag är här, även om det är rörigt.",
+      "transliteration": "Ya är här, även om det är rörigt",
+      "category": "Friendship",
+      "generated_at": "2026-11-30T08:44:00.058374"
     }
   ],
-  "last_updated": "2026-11-29T22:45:54.919093"
+  "last_updated": "2026-11-30T08:44:00.058376"
 }
