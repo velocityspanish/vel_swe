@@ -31083,7 +31083,28 @@
       "transliteration": "Ya är här, även om det är rörigt",
       "category": "Friendship",
       "generated_at": "2026-11-30T08:44:00.058374"
+    },
+    {
+      "english": "Can I see the menu, please?",
+      "swedish": "Får jag se menyn, tack?",
+      "transliteration": "Far jag se menyn, tack",
+      "category": "Restaurant",
+      "generated_at": "2026-11-30T21:30:42.661673"
+    },
+    {
+      "english": "What do you recommend today?",
+      "swedish": "Vad rekommenderar ni idag?",
+      "transliteration": "Vad rekommenderar ni idag",
+      "category": "Restaurant",
+      "generated_at": "2026-11-30T21:30:42.661686"
+    },
+    {
+      "english": "A table for two, please.",
+      "swedish": "Bord för två, tack.",
+      "transliteration": "Bord för två, tack",
+      "category": "Restaurant",
+      "generated_at": "2026-11-30T21:30:42.661688"
     }
   ],
-  "last_updated": "2026-11-30T08:44:00.058376"
+  "last_updated": "2026-11-30T21:30:42.661690"
 }
