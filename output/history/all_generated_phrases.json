@@ -31125,7 +31125,28 @@
       "transliteration": "Ef-ter froo-kost bör-jar yah yo-bba",
       "category": "Daily Routine",
       "generated_at": "2026-12-01T07:05:50.561936"
+    },
+    {
+      "english": "Hi, how’s it going?",
+      "swedish": "Hej, hur går det?",
+      "transliteration": "Hej, hur går dêt?",
+      "category": "Work",
+      "generated_at": "2026-12-01T16:18:17.185232"
+    },
+    {
+      "english": "I’m a bit tired today.",
+      "swedish": "Jag är lite trött idag.",
+      "transliteration": "Jaj är lite trögt î dag",
+      "category": "Work",
+      "generated_at": "2026-12-01T16:18:17.185246"
+    },
+    {
+      "english": "Are you free later?",
+      "swedish": "Är du ledig senare?",
+      "transliteration": "Är du leejig sejnare?",
+      "category": "Work",
+      "generated_at": "2026-12-01T16:18:17.185248"
     }
   ],
-  "last_updated": "2026-12-01T07:05:50.561939"
+  "last_updated": "2026-12-01T16:18:17.185250"
 }
