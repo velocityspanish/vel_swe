@@ -31104,7 +31104,28 @@
       "transliteration": "Bord för två, tack",
       "category": "Restaurant",
       "generated_at": "2026-11-30T21:30:42.661688"
+    },
+    {
+      "english": "I wake up, then I check my phone.",
+      "swedish": "Jag vaknar, sen kollar jag mobilen.",
+      "transliteration": "Yah vahk-nar, sen kohl-lar yah moe-bil-en",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T07:05:50.561919"
+    },
+    {
+      "english": "I take a shower, and I feel better.",
+      "swedish": "Jag duschar, och mår genast bättre.",
+      "transliteration": "Yah doo-schar, och mår gen-ast bet-ter",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T07:05:50.561934"
+    },
+    {
+      "english": "After breakfast, I start working.",
+      "swedish": "Efter frukost börjar jag jobba.",
+      "transliteration": "Ef-ter froo-kost bör-jar yah yo-bba",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T07:05:50.561936"
     }
   ],
-  "last_updated": "2026-11-30T21:30:42.661690"
+  "last_updated": "2026-12-01T07:05:50.561939"
 }
