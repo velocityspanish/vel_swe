@@ -31188,7 +31188,28 @@
       "transliteration": "Ta ett steg, och andas ut.",
       "category": "Growth",
       "generated_at": "2026-12-02T14:01:01.356682"
+    },
+    {
+      "english": "Thank you, I’m slowing down today.",
+      "swedish": "Tack, jag bromsar lite idag.",
+      "transliteration": "Tack, jag bromsar lite idag",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T21:45:27.044701"
+    },
+    {
+      "english": "I’m grateful, even small things matter.",
+      "swedish": "Jag är tacksam, små saker räknas.",
+      "transliteration": "Jag är tacksam, små saker räknas",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T21:45:27.044715"
+    },
+    {
+      "english": "Thanks for the help, really appreciate it.",
+      "swedish": "Tack för hjälpen, jag uppskattar det.",
+      "transliteration": "Tack för hjälpen, jag uppskattar det",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T21:45:27.044717"
     }
   ],
-  "last_updated": "2026-12-02T14:01:01.356684"
+  "last_updated": "2026-12-02T21:45:27.044718"
 }
