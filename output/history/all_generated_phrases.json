@@ -31230,7 +31230,28 @@
       "transliteration": "När tvivlet kommer, gör ändå.",
       "category": "Strength",
       "generated_at": "2026-12-03T10:21:41.972552"
+    },
+    {
+      "english": "Zero, please.",
+      "swedish": "Noll, tack.",
+      "transliteration": "Noll, tack",
+      "category": "Numbers",
+      "generated_at": "2026-12-03T18:33:28.324157"
+    },
+    {
+      "english": "I have one question.",
+      "swedish": "Jag har en fråga.",
+      "transliteration": "Ja har en fråga",
+      "category": "Numbers",
+      "generated_at": "2026-12-03T18:33:28.324172"
+    },
+    {
+      "english": "Two coffees, please.",
+      "swedish": "Två kaffe, tack.",
+      "transliteration": "Två kaffe, tack",
+      "category": "Numbers",
+      "generated_at": "2026-12-03T18:33:28.324173"
     }
   ],
-  "last_updated": "2026-12-03T10:21:41.972554"
+  "last_updated": "2026-12-03T18:33:28.324174"
 }
