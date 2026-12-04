@@ -31251,7 +31251,28 @@
       "transliteration": "Två kaffe, tack",
       "category": "Numbers",
       "generated_at": "2026-12-03T18:33:28.324173"
+    },
+    {
+      "english": "Hi, how’s it going today?",
+      "swedish": "Hej, hur är läget idag?",
+      "transliteration": "Heh, hrr är lä-get i-jag?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-04T17:07:13.024139"
+    },
+    {
+      "english": "Not too bad, and you?",
+      "swedish": "Det är ganska okej, och du?",
+      "transliteration": "Det är gan-ska o-kaj, och du?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-04T17:07:13.024155"
+    },
+    {
+      "english": "What are you up to?",
+      "swedish": "Vad har du för dig?",
+      "transliteration": "Va har du för dig?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-04T17:07:13.024156"
     }
   ],
-  "last_updated": "2026-12-03T18:33:28.324174"
+  "last_updated": "2026-12-04T17:07:13.024158"
 }
