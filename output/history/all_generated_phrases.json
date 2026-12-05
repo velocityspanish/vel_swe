@@ -31335,7 +31335,28 @@
       "transliteration": "Har ni havre-mjölk i:dah",
       "category": "Coffee Shop",
       "generated_at": "2026-12-05T17:17:51.378953"
+    },
+    {
+      "english": "Can we start now, please?",
+      "swedish": "Kan vi börja nu, tack?",
+      "transliteration": "Kan vi börja nu, tack",
+      "category": "School",
+      "generated_at": "2026-12-05T22:45:06.981569"
+    },
+    {
+      "english": "I forgot my homework again.",
+      "swedish": "Jag glömde läxan igen.",
+      "transliteration": "Jag glömde läxan igen",
+      "category": "School",
+      "generated_at": "2026-12-05T22:45:06.981586"
+    },
+    {
+      "english": "What page are we on?",
+      "swedish": "Vilken sida är vi på?",
+      "transliteration": "Vilken sida är vi på",
+      "category": "School",
+      "generated_at": "2026-12-05T22:45:06.981587"
     }
   ],
-  "last_updated": "2026-12-05T17:17:51.378954"
+  "last_updated": "2026-12-05T22:45:06.981588"
 }
