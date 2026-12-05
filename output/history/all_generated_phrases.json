@@ -31293,7 +31293,28 @@
       "transliteration": "Byt ut självkritik mot snäll ärlighet",
       "category": "Self Improvement",
       "generated_at": "2026-12-04T23:22:56.510759"
+    },
+    {
+      "english": "What time is it, exactly?",
+      "swedish": "Vad är klockan exakt?",
+      "transliteration": "Va är klockan e-ksakt?",
+      "category": "Time",
+      "generated_at": "2026-12-05T08:03:52.262481"
+    },
+    {
+      "english": "It's quarter past eight.",
+      "swedish": "Klockan är kvart över åtta.",
+      "transliteration": "Klockan är kvart över åtta",
+      "category": "Time",
+      "generated_at": "2026-12-05T08:03:52.262498"
+    },
+    {
+      "english": "It's ten minutes to nine.",
+      "swedish": "Det är tio i nio.",
+      "transliteration": "Det är tioi nio",
+      "category": "Time",
+      "generated_at": "2026-12-05T08:03:52.262499"
     }
   ],
-  "last_updated": "2026-12-04T23:22:56.510761"
+  "last_updated": "2026-12-05T08:03:52.262501"
 }
