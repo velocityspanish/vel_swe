@@ -31314,7 +31314,28 @@
       "transliteration": "Det är tioi nio",
       "category": "Time",
       "generated_at": "2026-12-05T08:03:52.262499"
+    },
+    {
+      "english": "Hi, can I get a coffee to go?",
+      "swedish": "Hej, kan jag få en kaffe att ta med?",
+      "transliteration": "Hej, kan jag få en kaʔfe att ta me:d",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-05T17:17:51.378938"
+    },
+    {
+      "english": "One latte, please, and no sugar.",
+      "swedish": "En latte, tack, och inget socker.",
+      "transliteration": "En la-te, tack, och inget sok-er",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-05T17:17:51.378951"
+    },
+    {
+      "english": "Do you have oat milk today?",
+      "swedish": "Har ni havremjölk idag?",
+      "transliteration": "Har ni havre-mjölk i:dah",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-05T17:17:51.378953"
     }
   ],
-  "last_updated": "2026-12-05T08:03:52.262501"
+  "last_updated": "2026-12-05T17:17:51.378954"
 }
