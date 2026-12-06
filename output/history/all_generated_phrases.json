@@ -31356,7 +31356,28 @@
       "transliteration": "Vilken sida är vi på",
       "category": "School",
       "generated_at": "2026-12-05T22:45:06.981587"
+    },
+    {
+      "english": "Acknowledge them, be patient, stay kind.",
+      "swedish": "Bekräfta dem, var tålmodig, var snäll.",
+      "transliteration": "Bekräfta dem, var tålamoodig, var snäll.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T07:49:38.259207"
+    },
+    {
+      "english": "You can say it nicer, try.",
+      "swedish": "Du kan säga det snällare, testa.",
+      "transliteration": "Du kan säga det snällare, testa.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T07:49:38.259222"
+    },
+    {
+      "english": "Pause, think, then respond gently.",
+      "swedish": "Stanna upp, tänk efter, svara snällt.",
+      "transliteration": "Stanna upp, tänk ef-ter, svara snällt.",
+      "category": "Kindness",
+      "generated_at": "2026-12-06T07:49:38.259223"
     }
   ],
-  "last_updated": "2026-12-05T22:45:06.981588"
+  "last_updated": "2026-12-06T07:49:38.259224"
 }
