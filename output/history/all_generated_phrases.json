@@ -31398,7 +31398,28 @@
       "transliteration": "Säg de t äj-jen, det loss-nar snart",
       "category": "Purpose",
       "generated_at": "2026-12-06T17:15:24.618683"
+    },
+    {
+      "english": "I feel a bit under the weather.",
+      "swedish": "Jag mår lite dåligt.",
+      "transliteration": "Jag mår lite dålit",
+      "category": "Health",
+      "generated_at": "2026-12-06T22:51:25.892099"
+    },
+    {
+      "english": "My head hurts, I need rest.",
+      "swedish": "Jag har ont i huvudet, jag vilar.",
+      "transliteration": "Jag har ont i huve't, jag vilar",
+      "category": "Health",
+      "generated_at": "2026-12-06T22:51:25.892114"
+    },
+    {
+      "english": "My throat is sore today.",
+      "swedish": "Jag har ont i halsen idag.",
+      "transliteration": "Jag har ont i halsen idag",
+      "category": "Health",
+      "generated_at": "2026-12-06T22:51:25.892115"
     }
   ],
-  "last_updated": "2026-12-06T17:15:24.618685"
+  "last_updated": "2026-12-06T22:51:25.892117"
 }
