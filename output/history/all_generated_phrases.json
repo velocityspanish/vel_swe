@@ -31419,7 +31419,28 @@
       "transliteration": "Jag har ont i halsen idag",
       "category": "Health",
       "generated_at": "2026-12-06T22:51:25.892115"
+    },
+    {
+      "english": "Breathe in slowly, then out.",
+      "swedish": "Andas in lugnt, och andas ut.",
+      "transliteration": "Andas in lugnt, och andas ut.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T08:36:27.017461"
+    },
+    {
+      "english": "Relax your shoulders, let go.",
+      "swedish": "Släpp axlarna, slappna av.",
+      "transliteration": "Släpp axlarna, slappna av.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T08:36:27.017476"
+    },
+    {
+      "english": "Feel your feet, steady and warm.",
+      "swedish": "Känn fötterna, stadigt och varmt.",
+      "transliteration": "Känn fötterna, stadigt och varmt.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T08:36:27.017479"
     }
   ],
-  "last_updated": "2026-12-06T22:51:25.892117"
+  "last_updated": "2026-12-07T08:36:27.017481"
 }
