@@ -31608,7 +31608,28 @@
       "transliteration": "Hoppet tar plats, och du drar i-gång",
       "category": "Hope",
       "generated_at": "2026-12-10T06:20:57.811197"
+    },
+    {
+      "english": "Hey family, how are you today?",
+      "swedish": "Hej alla hemma, hur mår ni idag?",
+      "transliteration": "Hej alla hemma, hur mår ni ida?",
+      "category": "Family",
+      "generated_at": "2026-12-10T14:37:48.666247"
+    },
+    {
+      "english": "Family dinner is ready, come sit.",
+      "swedish": "Middagen är klar, kom och sätt dig.",
+      "transliteration": "Middagen är klar, kom och sätt dig.",
+      "category": "Family",
+      "generated_at": "2026-12-10T14:37:48.666264"
+    },
+    {
+      "english": "Do you all want tea right now?",
+      "swedish": "Vill ni ha te nu allihop?",
+      "transliteration": "Vill ni ha te nu allihop?",
+      "category": "Family",
+      "generated_at": "2026-12-10T14:37:48.666266"
     }
   ],
-  "last_updated": "2026-12-10T06:20:57.811199"
+  "last_updated": "2026-12-10T14:37:48.666267"
 }
