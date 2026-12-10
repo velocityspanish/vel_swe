@@ -31587,7 +31587,28 @@
       "transliteration": "Andas in, sen svarar du.",
       "category": "Courage",
       "generated_at": "2026-12-09T23:31:25.540982"
+    },
+    {
+      "english": "Hope, even when it feels pointless.",
+      "swedish": "Hoppet finns kvar, även när det känns meningslöst.",
+      "transliteration": "Håpptet finns kvar, äv-en när det känns meningslöst",
+      "category": "Hope",
+      "generated_at": "2026-12-10T06:20:57.811183"
+    },
+    {
+      "english": "Hold on, one more day.",
+      "swedish": "Håll ut, en dag till.",
+      "transliteration": "Håll ut, en dag till",
+      "category": "Hope",
+      "generated_at": "2026-12-10T06:20:57.811195"
+    },
+    {
+      "english": "Hope breathes in, and you start.",
+      "swedish": "Hoppet tar plats, och du drar igång.",
+      "transliteration": "Hoppet tar plats, och du drar i-gång",
+      "category": "Hope",
+      "generated_at": "2026-12-10T06:20:57.811197"
     }
   ],
-  "last_updated": "2026-12-09T23:31:25.540985"
+  "last_updated": "2026-12-10T06:20:57.811199"
 }
