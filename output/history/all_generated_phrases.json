@@ -31671,7 +31671,28 @@
       "transliteration": "Förlåt, jag hörde inte riktigt vad du sa",
       "category": "Introductions",
       "generated_at": "2026-12-11T08:08:54.347920"
+    },
+    {
+      "english": "I get up and make my bed.",
+      "swedish": "Jag går upp och bäddar sängen.",
+      "transliteration": "Jaɡ går upp och bäddar sängen",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-11T15:25:22.801453"
+    },
+    {
+      "english": "I open the curtains and get light.",
+      "swedish": "Jag drar för gardinerna, och får ljus.",
+      "transliteration": "Jaɡ drar för gardinerna, och får ljus",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-11T15:25:22.801465"
+    },
+    {
+      "english": "I brush my teeth, then I rinse.",
+      "swedish": "Jag borstar tänderna, och sköljer efteråt.",
+      "transliteration": "Jaɡ borstar tänderna, och sköljer efteråt",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-11T15:25:22.801467"
     }
   ],
-  "last_updated": "2026-12-11T08:08:54.347922"
+  "last_updated": "2026-12-11T15:25:22.801469"
 }
