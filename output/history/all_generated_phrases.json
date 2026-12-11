@@ -31650,7 +31650,28 @@
       "transliteration": "Tjock dim-ma har dra-git in",
       "category": "Weather",
       "generated_at": "2026-12-11T01:39:45.286901"
+    },
+    {
+      "english": "Hi, I’m looking forward to learning Swedish.",
+      "swedish": "Hej, jag ser fram emot att lära mig svenska.",
+      "transliteration": "Hej, jag ser fram emot att lära mig svenska",
+      "category": "Introductions",
+      "generated_at": "2026-12-11T08:08:54.347905"
+    },
+    {
+      "english": "Good morning! How’s everything today?",
+      "swedish": "God morgon! Hur är det med allt idag?",
+      "transliteration": "God morgon! Hur är det med allt idag",
+      "category": "Introductions",
+      "generated_at": "2026-12-11T08:08:54.347918"
+    },
+    {
+      "english": "Sorry, I didn’t catch what you said.",
+      "swedish": "Förlåt, jag hörde inte riktigt vad du sa.",
+      "transliteration": "Förlåt, jag hörde inte riktigt vad du sa",
+      "category": "Introductions",
+      "generated_at": "2026-12-11T08:08:54.347920"
     }
   ],
-  "last_updated": "2026-12-11T01:39:45.286902"
+  "last_updated": "2026-12-11T08:08:54.347922"
 }
