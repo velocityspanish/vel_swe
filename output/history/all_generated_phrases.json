@@ -31629,7 +31629,28 @@
       "transliteration": "Vill ni ha te nu allihop?",
       "category": "Family",
       "generated_at": "2026-12-10T14:37:48.666266"
+    },
+    {
+      "english": "The wind is really picking up.",
+      "swedish": "Det blåser riktigt mycket nu.",
+      "transliteration": "Det blå-ser rik-tigt myck-et nu",
+      "category": "Weather",
+      "generated_at": "2026-12-11T01:39:45.286884"
+    },
+    {
+      "english": "I can smell rain in the air.",
+      "swedish": "Jag känner att det luktar regn.",
+      "transliteration": "Jag kän-ner att det luktar regn",
+      "category": "Weather",
+      "generated_at": "2026-12-11T01:39:45.286900"
+    },
+    {
+      "english": "Thick fog is rolling in.",
+      "swedish": "Tjock dimma har dragit in.",
+      "transliteration": "Tjock dim-ma har dra-git in",
+      "category": "Weather",
+      "generated_at": "2026-12-11T01:39:45.286901"
     }
   ],
-  "last_updated": "2026-12-10T14:37:48.666267"
+  "last_updated": "2026-12-11T01:39:45.286902"
 }
