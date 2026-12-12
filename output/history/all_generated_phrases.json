@@ -31713,7 +31713,28 @@
       "transliteration": "Fråga först, svara sen på svenska",
       "category": "Success",
       "generated_at": "2026-12-12T01:38:22.315979"
+    },
+    {
+      "english": "Good morning, how did you sleep?",
+      "swedish": "God morgon, hur sov du?",
+      "transliteration": "God morgon, hur sov du",
+      "category": "Work",
+      "generated_at": "2026-12-12T08:19:42.749432"
+    },
+    {
+      "english": "I’m heading out, see you soon.",
+      "swedish": "Jag drar nu, vi hörs snart.",
+      "transliteration": "Jag drar nu, vi hörs snart",
+      "category": "Work",
+      "generated_at": "2026-12-12T08:19:42.749449"
+    },
+    {
+      "english": "Do you want coffee, or tea?",
+      "swedish": "Vill du ha kaffe, eller te?",
+      "transliteration": "Vill du ha kaffe, eller te",
+      "category": "Work",
+      "generated_at": "2026-12-12T08:19:42.749451"
     }
   ],
-  "last_updated": "2026-12-12T01:38:22.315981"
+  "last_updated": "2026-12-12T08:19:42.749453"
 }
