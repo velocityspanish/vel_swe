@@ -31734,7 +31734,28 @@
       "transliteration": "Vill du ha kaffe, eller te",
       "category": "Work",
       "generated_at": "2026-12-12T08:19:42.749451"
+    },
+    {
+      "english": "I’ll have some coffee, please.",
+      "swedish": "Jag tar gärna lite kaffe, tack.",
+      "transliteration": "Ja tar gärna lite kaffé, tack.",
+      "category": "Food",
+      "generated_at": "2026-12-12T14:56:16.640443"
+    },
+    {
+      "english": "What’s for dinner tonight?",
+      "swedish": "Vad blir det för mat ikväll?",
+      "transliteration": "Va blir de för mat ikväll?",
+      "category": "Food",
+      "generated_at": "2026-12-12T14:56:16.640460"
+    },
+    {
+      "english": "I’m hungry, let’s eat.",
+      "swedish": "Jag är hungrig, vi äter nu.",
+      "transliteration": "Ja ä hungrig, vi äter nu.",
+      "category": "Food",
+      "generated_at": "2026-12-12T14:56:16.640462"
     }
   ],
-  "last_updated": "2026-12-12T08:19:42.749453"
+  "last_updated": "2026-12-12T14:56:16.640464"
 }
