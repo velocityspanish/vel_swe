@@ -31797,7 +31797,28 @@
       "transliteration": "Fö-låt, det blev lite fel.",
       "category": "Apologizing",
       "generated_at": "2026-12-13T06:32:43.172989"
+    },
+    {
+      "english": "You’re really easy to talk to.",
+      "swedish": "Du är så lätt att prata med.",
+      "transliteration": "Du är så lätt att prata med",
+      "category": "Compliments",
+      "generated_at": "2026-12-13T13:38:06.101745"
+    },
+    {
+      "english": "I love how you explain things.",
+      "swedish": "Jag gillar verkligen hur du förklarar.",
+      "transliteration": "Jag gillar verkligen hur du förklarar",
+      "category": "Compliments",
+      "generated_at": "2026-12-13T13:38:06.101761"
+    },
+    {
+      "english": "You have great taste in music.",
+      "swedish": "Du har riktigt bra musiksmak.",
+      "transliteration": "Du har riktigt bra musiksmak",
+      "category": "Compliments",
+      "generated_at": "2026-12-13T13:38:06.101763"
     }
   ],
-  "last_updated": "2026-12-13T06:32:43.172991"
+  "last_updated": "2026-12-13T13:38:06.101765"
 }
