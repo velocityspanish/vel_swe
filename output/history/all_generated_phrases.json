@@ -31776,7 +31776,28 @@
       "transliteration": "Skriv ner, sen tar du nästa sak.",
       "category": "Growth",
       "generated_at": "2026-12-13T00:15:11.646718"
+    },
+    {
+      "english": "Sorry, that was my mistake.",
+      "swedish": "Förlåt, det var mitt fel.",
+      "transliteration": "Fö-låt, det var mitt fel.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-13T06:32:43.172965"
+    },
+    {
+      "english": "Sorry, I spoke too fast.",
+      "swedish": "Förlåt, jag sa det för snabbt.",
+      "transliteration": "Fö-låt, jag sa de(t) för snabbt.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-13T06:32:43.172987"
+    },
+    {
+      "english": "Sorry about the confusion there.",
+      "swedish": "Förlåt, det blev lite fel.",
+      "transliteration": "Fö-låt, det blev lite fel.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-13T06:32:43.172989"
     }
   ],
-  "last_updated": "2026-12-13T00:15:11.646720"
+  "last_updated": "2026-12-13T06:32:43.172991"
 }
