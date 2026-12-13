@@ -31818,7 +31818,28 @@
       "transliteration": "Du har riktigt bra musiksmak",
       "category": "Compliments",
       "generated_at": "2026-12-13T13:38:06.101763"
+    },
+    {
+      "english": "Hi, how are you today?",
+      "swedish": "Hej, hur mår du idag?",
+      "transliteration": "Hej, hur mår dui-dag?",
+      "category": "Greetings",
+      "generated_at": "2026-12-13T23:53:48.351320"
+    },
+    {
+      "english": "Hey there, what’s up?",
+      "swedish": "Tjena, hur är läget?",
+      "transliteration": "Tje-na, hur är lä-get?",
+      "category": "Greetings",
+      "generated_at": "2026-12-13T23:53:48.351335"
+    },
+    {
+      "english": "Good morning, have a nice day!",
+      "swedish": "God morgon, ha en bra dag!",
+      "transliteration": "God mor-gon, ha en bra daj!",
+      "category": "Greetings",
+      "generated_at": "2026-12-13T23:53:48.351336"
     }
   ],
-  "last_updated": "2026-12-13T13:38:06.101765"
+  "last_updated": "2026-12-13T23:53:48.351337"
 }
