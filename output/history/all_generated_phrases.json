@@ -31860,7 +31860,28 @@
       "transliteration": "Kan jag få tre kaffe med mig?",
       "category": "Numbers",
       "generated_at": "2026-12-14T06:35:09.778397"
+    },
+    {
+      "english": "I’m grateful for this quiet moment, today.",
+      "swedish": "Jag är tacksam för den här lugna stunden.",
+      "transliteration": "Yah är TAK-sam för den här LUG-na stun-den",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T14:32:43.110638"
+    },
+    {
+      "english": "Thank you, I can breathe again, now.",
+      "swedish": "Tack, jag kan andas ut igen nu.",
+      "transliteration": "Tack, yah kan AN-das ut I-gen nu",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T14:32:43.110655"
+    },
+    {
+      "english": "I notice small good things, and smile.",
+      "swedish": "Jag ser små bra saker, och ler.",
+      "transliteration": "Yah ser sma BRA sa-ker, och ler",
+      "category": "Gratitude",
+      "generated_at": "2026-12-14T14:32:43.110657"
     }
   ],
-  "last_updated": "2026-12-14T06:35:09.778399"
+  "last_updated": "2026-12-14T14:32:43.110659"
 }
