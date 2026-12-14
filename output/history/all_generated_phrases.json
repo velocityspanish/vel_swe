@@ -31839,7 +31839,28 @@
       "transliteration": "God mor-gon, ha en bra daj!",
       "category": "Greetings",
       "generated_at": "2026-12-13T23:53:48.351336"
+    },
+    {
+      "english": "Just one moment, please.",
+      "swedish": "Vänta bara en minut, tack.",
+      "transliteration": "Vänta bara en minit, tack.",
+      "category": "Numbers",
+      "generated_at": "2026-12-14T06:35:09.778383"
+    },
+    {
+      "english": "I’ll have two beers, please.",
+      "swedish": "Jag tar två öl, tack.",
+      "transliteration": "Jag tar två öl, tack.",
+      "category": "Numbers",
+      "generated_at": "2026-12-14T06:35:09.778395"
+    },
+    {
+      "english": "Can I get three coffees to go?",
+      "swedish": "Kan jag få tre kaffe med mig?",
+      "transliteration": "Kan jag få tre kaffe med mig?",
+      "category": "Numbers",
+      "generated_at": "2026-12-14T06:35:09.778397"
     }
   ],
-  "last_updated": "2026-12-13T23:53:48.351337"
+  "last_updated": "2026-12-14T06:35:09.778399"
 }
