@@ -31902,7 +31902,28 @@
       "transliteration": "Låt axlarna sjunka, sluta bråka.",
       "category": "Inner Peace",
       "generated_at": "2026-12-15T05:19:52.426764"
+    },
+    {
+      "english": "Hi, do you speak English?",
+      "swedish": "Hej, pratar du engelska?",
+      "transliteration": "Hej, pratar du engelska?",
+      "category": "Travel",
+      "generated_at": "2026-12-15T12:52:48.878376"
+    },
+    {
+      "english": "Where is the closest bus stop?",
+      "swedish": "Var ligger närmaste busshållplats?",
+      "transliteration": "Var ligger närmaste busshållplats?",
+      "category": "Travel",
+      "generated_at": "2026-12-15T12:52:48.878394"
+    },
+    {
+      "english": "How much is a ticket to Stockholm?",
+      "swedish": "Vad kostar en biljett till Stockholm?",
+      "transliteration": "Vad kostar en biljett till Stockholm?",
+      "category": "Travel",
+      "generated_at": "2026-12-15T12:52:48.878395"
     }
   ],
-  "last_updated": "2026-12-15T05:19:52.426766"
+  "last_updated": "2026-12-15T12:52:48.878397"
 }
