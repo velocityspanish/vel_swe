@@ -31923,7 +31923,28 @@
       "transliteration": "Vad kostar en biljett till Stockholm?",
       "category": "Travel",
       "generated_at": "2026-12-15T12:52:48.878395"
+    },
+    {
+      "english": "I’m really happy today, honestly.",
+      "swedish": "Jag är jätteglad idag, på riktigt.",
+      "transliteration": "Jai jätte-glad i dag, på rik-tit",
+      "category": "Emotions",
+      "generated_at": "2026-12-15T19:41:11.848654"
+    },
+    {
+      "english": "I feel calm right now, finally.",
+      "swedish": "Jag känner mig lugn nu, äntligen.",
+      "transliteration": "Jai känner mig lugn nu, änt-ligen",
+      "category": "Emotions",
+      "generated_at": "2026-12-15T19:41:11.848670"
+    },
+    {
+      "english": "I’m stressed out, I can’t focus.",
+      "swedish": "Jag är stressad, jag kan inte fokusera.",
+      "transliteration": "Jai är stressad, jai kan inte fo-ku-se-ra",
+      "category": "Emotions",
+      "generated_at": "2026-12-15T19:41:11.848671"
     }
   ],
-  "last_updated": "2026-12-15T12:52:48.878397"
+  "last_updated": "2026-12-15T19:41:11.848672"
 }
