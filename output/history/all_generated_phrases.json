@@ -32007,7 +32007,28 @@
       "transliteration": "Håll det enkelt, bara börja",
       "category": "Purpose",
       "generated_at": "2026-12-16T11:49:36.432146"
+    },
+    {
+      "english": "Walk straight, then keep going",
+      "swedish": "Gå rakt fram, sen fortsätt bara",
+      "transliteration": "Gå rakt fram, sen fortsätt bara",
+      "category": "Directions",
+      "generated_at": "2026-12-16T19:00:14.759506"
+    },
+    {
+      "english": "Take the first right, then stop",
+      "swedish": "Sväng höger i första korsningen, stanna sen",
+      "transliteration": "Sväng höger i första korsningen, stanna sen",
+      "category": "Directions",
+      "generated_at": "2026-12-16T19:00:14.759522"
+    },
+    {
+      "english": "Go left at the big intersection",
+      "swedish": "Ta vänster vid den stora korsningen",
+      "transliteration": "Ta vänster vid den stora korsningen",
+      "category": "Directions",
+      "generated_at": "2026-12-16T19:00:14.759524"
     }
   ],
-  "last_updated": "2026-12-16T11:49:36.432148"
+  "last_updated": "2026-12-16T19:00:14.759526"
 }
