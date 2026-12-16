@@ -32028,7 +32028,28 @@
       "transliteration": "Ta vänster vid den stora korsningen",
       "category": "Directions",
       "generated_at": "2026-12-16T19:00:14.759524"
+    },
+    {
+      "english": "I’m here, no pressure, just listen.",
+      "swedish": "Jag är här, ingen press, bara lyssna.",
+      "transliteration": "Yai är här, ingen press, bara lyssna",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T23:09:45.072409"
+    },
+    {
+      "english": "Take your time, I understand.",
+      "swedish": "Ta din tid, jag fattar.",
+      "transliteration": "Ta din tid, jag fattar",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T23:09:45.072442"
+    },
+    {
+      "english": "Thanks for telling me, really.",
+      "swedish": "Tack för att du säger det, verkligen.",
+      "transliteration": "Tack för att du säger det, verkligen",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T23:09:45.072444"
     }
   ],
-  "last_updated": "2026-12-16T19:00:14.759526"
+  "last_updated": "2026-12-16T23:09:45.072445"
 }
