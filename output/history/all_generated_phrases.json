@@ -31986,7 +31986,28 @@
       "transliteration": "Känn brännan, sluta inte än.",
       "category": "Strength",
       "generated_at": "2026-12-16T07:45:11.421681"
+    },
+    {
+      "english": "Say it, then try again",
+      "swedish": "Säg det, och försök igen",
+      "transliteration": "Säg det, och försök igen",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T11:49:36.432131"
+    },
+    {
+      "english": "Ask kindly, get the answer",
+      "swedish": "Fråga snällt, få svar",
+      "transliteration": "Fråga snällt, få svar",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T11:49:36.432144"
+    },
+    {
+      "english": "Keep it simple, just start",
+      "swedish": "Håll det enkelt, bara börja",
+      "transliteration": "Håll det enkelt, bara börja",
+      "category": "Purpose",
+      "generated_at": "2026-12-16T11:49:36.432146"
     }
   ],
-  "last_updated": "2026-12-16T07:45:11.421683"
+  "last_updated": "2026-12-16T11:49:36.432148"
 }
