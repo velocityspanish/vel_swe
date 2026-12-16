@@ -31944,7 +31944,28 @@
       "transliteration": "Jai är stressad, jai kan inte fo-ku-se-ra",
       "category": "Emotions",
       "generated_at": "2026-12-15T19:41:11.848671"
+    },
+    {
+      "english": "Could I get a glass of water, please?",
+      "swedish": "Kan jag få ett glas vatten, tack?",
+      "transliteration": "Kan jag få ett glas vatten, tack?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-16T03:48:06.567102"
+    },
+    {
+      "english": "Do you have something vegetarian on the menu?",
+      "swedish": "Finns det något vegetariskt här, i menyn?",
+      "transliteration": "Finns det något vegetariskt här, i menyn?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-16T03:48:06.567115"
+    },
+    {
+      "english": "I’d like the chicken, if it’s available.",
+      "swedish": "Jag tar kyckling, om den finns.",
+      "transliteration": "Jag tar kyckling, om den finns.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-16T03:48:06.567117"
     }
   ],
-  "last_updated": "2026-12-15T19:41:11.848672"
+  "last_updated": "2026-12-16T03:48:06.567118"
 }
