@@ -32175,7 +32175,28 @@
       "transliteration": "Häng kvar, det kan bli bä-tre",
       "category": "Hope",
       "generated_at": "2026-12-18T20:40:08.234617"
+    },
+    {
+      "english": "I love you, without rushing anything.",
+      "swedish": "Jag älskar dig, utan att stressa.",
+      "transliteration": "Ya älskar dej, utan att stressa",
+      "category": "Love",
+      "generated_at": "2026-12-19T05:29:43.416548"
+    },
+    {
+      "english": "I’m thinking of you, right now.",
+      "swedish": "Jag tänker på dig, just nu.",
+      "transliteration": "Ya tänker på dej, just nu",
+      "category": "Love",
+      "generated_at": "2026-12-19T05:29:43.416564"
+    },
+    {
+      "english": "Stay with me, even when it’s hard.",
+      "swedish": "Stanna hos mig, även när det är svårt.",
+      "transliteration": "Stanna hos mig, även när de är svårt",
+      "category": "Love",
+      "generated_at": "2026-12-19T05:29:43.416566"
     }
   ],
-  "last_updated": "2026-12-18T20:40:08.234618"
+  "last_updated": "2026-12-19T05:29:43.416568"
 }
