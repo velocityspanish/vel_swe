@@ -32217,7 +32217,28 @@
       "transliteration": "Var-je för-sök gör dig li-te bätt-re",
       "category": "Motivation",
       "generated_at": "2026-12-19T14:18:09.036147"
+    },
+    {
+      "english": "I’m nervous, still I’ll say it.",
+      "swedish": "Jag är nervös, ändå säger jag det.",
+      "transliteration": "Schag äj nervös, ändå säjer ja det",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T19:55:18.985003"
+    },
+    {
+      "english": "Take it slow, you’ve got this.",
+      "swedish": "Ta det lugnt, du fixar det.",
+      "transliteration": "Ta det lugnt, du fixar det",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T19:55:18.985017"
+    },
+    {
+      "english": "I ask again, and try once more.",
+      "swedish": "Jag frågar igen, och försöker igen.",
+      "transliteration": "Jag frågar äen, och försöker äen",
+      "category": "Confidence",
+      "generated_at": "2026-12-19T19:55:18.985018"
     }
   ],
-  "last_updated": "2026-12-19T14:18:09.036149"
+  "last_updated": "2026-12-19T19:55:18.985020"
 }
