@@ -32259,7 +32259,28 @@
       "transliteration": "Du kan börja om redan nu.",
       "category": "Wisdom",
       "generated_at": "2026-12-20T05:19:53.806512"
+    },
+    {
+      "english": "Where is the checkout, please?",
+      "swedish": "Var är kassan, snälla?",
+      "transliteration": "Var är kas-san, snälla?",
+      "category": "Shopping",
+      "generated_at": "2026-12-20T14:38:38.123983"
+    },
+    {
+      "english": "Do you have this in another size?",
+      "swedish": "Har ni den i en annan storlek?",
+      "transliteration": "Har ni den i en an-nan stor-lek?",
+      "category": "Shopping",
+      "generated_at": "2026-12-20T14:38:38.123995"
+    },
+    {
+      "english": "How much does this cost?",
+      "swedish": "Vad kostar den här?",
+      "transliteration": "Vad kos-tar den här?",
+      "category": "Shopping",
+      "generated_at": "2026-12-20T14:38:38.123997"
     }
   ],
-  "last_updated": "2026-12-20T05:19:53.806514"
+  "last_updated": "2026-12-20T14:38:38.123998"
 }
