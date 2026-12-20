@@ -1,6 +1,5 @@
 {
   "deck": [
-    "chick",
     "sprout",
     "owl",
     "frog",
@@ -13,7 +12,8 @@
     "panda",
     "bear",
     "koala",
-    "dragon"
+    "dragon",
+    "chick"
   ],
-  "updated": "2026-12-20T14:38:29.513350"
+  "updated": "2026-12-20T20:12:49.517706"
 }

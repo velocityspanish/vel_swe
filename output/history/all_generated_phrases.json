@@ -32280,7 +32280,28 @@
       "transliteration": "Vad kos-tar den här?",
       "category": "Shopping",
       "generated_at": "2026-12-20T14:38:38.123997"
+    },
+    {
+      "english": "I’ll take it slow, then try again.",
+      "swedish": "Jag tar det lugnt, sen försöker igen.",
+      "transliteration": "Ja tar de lugnt, sen försöker igen",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T20:12:57.204621"
+    },
+    {
+      "english": "Even if it’s messy, I keep going.",
+      "swedish": "Även om det blir stökigt, kör jag vidare.",
+      "transliteration": "Evel om de blir stökigt, kör ja vidare",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T20:12:57.204634"
+    },
+    {
+      "english": "I misspeak, then I correct myself.",
+      "swedish": "Jag säger fel, men rättar mig direkt.",
+      "transliteration": "Ja säjer fel, men rättar mig direkt",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T20:12:57.204636"
     }
   ],
-  "last_updated": "2026-12-20T14:38:38.123998"
+  "last_updated": "2026-12-20T20:12:57.204638"
 }
