@@ -32238,7 +32238,28 @@
       "transliteration": "Jag frågar äen, och försöker äen",
       "category": "Confidence",
       "generated_at": "2026-12-19T19:55:18.985018"
+    },
+    {
+      "english": "Pause for a moment, just breathe.",
+      "swedish": "Pausa en stund, bara andas.",
+      "transliteration": "Pausa en stund, bara andas.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T05:19:53.806491"
+    },
+    {
+      "english": "Let it be, even when it’s hard.",
+      "swedish": "Låt det vara, även när det är svårt.",
+      "transliteration": "Låt det vara, även när det är svårt.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T05:19:53.806510"
+    },
+    {
+      "english": "You can start over right now.",
+      "swedish": "Du kan börja om redan nu.",
+      "transliteration": "Du kan börja om redan nu.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T05:19:53.806512"
     }
   ],
-  "last_updated": "2026-12-19T19:55:18.985020"
+  "last_updated": "2026-12-20T05:19:53.806514"
 }
