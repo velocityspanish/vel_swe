@@ -32322,7 +32322,28 @@
       "transliteration": "Det är precis efter sju nu.",
       "category": "Time",
       "generated_at": "2026-12-21T05:55:39.180474"
+    },
+    {
+      "english": "Sorry, I didn’t understand you.",
+      "swedish": "Förlåt, jag fattade inte.",
+      "transliteration": "Föurlåt, jag fattade inte.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-21T17:59:24.005977"
+    },
+    {
+      "english": "Sorry, I made a mistake.",
+      "swedish": "Förlåt, jag gjorde fel.",
+      "transliteration": "Föurlåt, jag gjorde fel.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-21T17:59:24.005991"
+    },
+    {
+      "english": "Sorry, that was uncalled for.",
+      "swedish": "Förlåt, det var inte okej.",
+      "transliteration": "Föurlåt, det var inte okej.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-21T17:59:24.005992"
     }
   ],
-  "last_updated": "2026-12-21T05:55:39.180476"
+  "last_updated": "2026-12-21T17:59:24.005994"
 }
