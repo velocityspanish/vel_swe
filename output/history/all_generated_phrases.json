@@ -32301,7 +32301,28 @@
       "transliteration": "Ja säjer fel, men rättar mig direkt",
       "category": "Perseverance",
       "generated_at": "2026-12-20T20:12:57.204636"
+    },
+    {
+      "english": "Do you know what time it is?",
+      "swedish": "Vet du vad klockan är?",
+      "transliteration": "Vet du vad klockan är?",
+      "category": "Time",
+      "generated_at": "2026-12-21T05:55:39.180455"
+    },
+    {
+      "english": "It's eight o'clock sharp, by the way.",
+      "swedish": "Förresten, klockan är exakt åtta.",
+      "transliteration": "Förresten, klockan är exakt åtta.",
+      "category": "Time",
+      "generated_at": "2026-12-21T05:55:39.180472"
+    },
+    {
+      "english": "It’s just after seven now.",
+      "swedish": "Det är precis efter sju nu.",
+      "transliteration": "Det är precis efter sju nu.",
+      "category": "Time",
+      "generated_at": "2026-12-21T05:55:39.180474"
     }
   ],
-  "last_updated": "2026-12-20T20:12:57.204638"
+  "last_updated": "2026-12-21T05:55:39.180476"
 }
