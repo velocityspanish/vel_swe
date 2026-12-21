@@ -32343,7 +32343,28 @@
       "transliteration": "Föurlåt, det var inte okej.",
       "category": "Apologizing",
       "generated_at": "2026-12-21T17:59:24.005992"
+    },
+    {
+      "english": "I let go, and it feels lighter.",
+      "swedish": "Jag släpper taget, och det känns lättare.",
+      "transliteration": "Yäj släp-per-ta-get, och de känns lätt-a-reh",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T23:09:15.717810"
+    },
+    {
+      "english": "I notice the good things right now.",
+      "swedish": "Jag ser de bra grejerna just nu.",
+      "transliteration": "Yäj ser de bra grej-er-na just nu",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T23:09:15.717825"
+    },
+    {
+      "english": "Small wins count, even today.",
+      "swedish": "Små vinster räknas, även idag.",
+      "transliteration": "Små vin-ster räknas, även i-dag",
+      "category": "Happiness",
+      "generated_at": "2026-12-21T23:09:15.717826"
     }
   ],
-  "last_updated": "2026-12-21T17:59:24.005994"
+  "last_updated": "2026-12-21T23:09:15.717828"
 }
