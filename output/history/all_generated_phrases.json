@@ -32364,7 +32364,28 @@
       "transliteration": "Små vin-ster räknas, även i-dag",
       "category": "Happiness",
       "generated_at": "2026-12-21T23:09:15.717826"
+    },
+    {
+      "english": "Good to see you, take care.",
+      "swedish": "Vad kul att se dig, ha det bra.",
+      "transliteration": "Våd kul att se dig, ha det brå",
+      "category": "Greetings",
+      "generated_at": "2026-12-22T06:53:09.246582"
+    },
+    {
+      "english": "Hey, long time no see!",
+      "swedish": "Tjena, det var länge sen.",
+      "transliteration": "Tjèna, det var länge sen",
+      "category": "Greetings",
+      "generated_at": "2026-12-22T06:53:09.246597"
+    },
+    {
+      "english": "Morning! Ready for today?",
+      "swedish": "God morgon! Är du redo för idag?",
+      "transliteration": "God morgon! är du redo för idag",
+      "category": "Greetings",
+      "generated_at": "2026-12-22T06:53:09.246599"
     }
   ],
-  "last_updated": "2026-12-21T23:09:15.717828"
+  "last_updated": "2026-12-22T06:53:09.246601"
 }
