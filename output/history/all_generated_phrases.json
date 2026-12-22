@@ -32385,7 +32385,28 @@
       "transliteration": "God morgon! är du redo för idag",
       "category": "Greetings",
       "generated_at": "2026-12-22T06:53:09.246599"
+    },
+    {
+      "english": "Nice to see you again, then!",
+      "swedish": "Kul att se dig igen!",
+      "transliteration": "Kul att se dig igen",
+      "category": "Small Talk",
+      "generated_at": "2026-12-22T15:57:52.078370"
+    },
+    {
+      "english": "How’s the day treating you so far?",
+      "swedish": "Hur går dagen för dig än så länge?",
+      "transliteration": "Hur går dagen för dig än så länge",
+      "category": "Small Talk",
+      "generated_at": "2026-12-22T15:57:52.078386"
+    },
+    {
+      "english": "I’m doing okay, thanks for asking.",
+      "swedish": "Jag mår bra, tack som frågar.",
+      "transliteration": "Jag mår bra, tack som frågar",
+      "category": "Small Talk",
+      "generated_at": "2026-12-22T15:57:52.078387"
     }
   ],
-  "last_updated": "2026-12-22T06:53:09.246601"
+  "last_updated": "2026-12-22T15:57:52.078389"
 }
