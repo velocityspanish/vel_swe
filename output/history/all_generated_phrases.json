@@ -32448,7 +32448,28 @@
       "transliteration": "Tack för att du är här med mig",
       "category": "Gratitude",
       "generated_at": "2026-12-23T06:17:20.750958"
+    },
+    {
+      "english": "I forgive, even if it hurts.",
+      "swedish": "Jag förlåter, även om det svider.",
+      "transliteration": "Ya förlåt-er, a-ven om det si-der",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T15:52:01.269316"
+    },
+    {
+      "english": "I let it go, and move forward.",
+      "swedish": "Jag släpper det, och går vidare.",
+      "transliteration": "Ya släp-per det, och går vida-re",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T15:52:01.269331"
+    },
+    {
+      "english": "I won't hold on to this.",
+      "swedish": "Jag tänker inte hålla kvar det här.",
+      "transliteration": "Ya tänk-er inte hål-la kvar det här",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-23T15:52:01.269332"
     }
   ],
-  "last_updated": "2026-12-23T06:17:20.750960"
+  "last_updated": "2026-12-23T15:52:01.269334"
 }
