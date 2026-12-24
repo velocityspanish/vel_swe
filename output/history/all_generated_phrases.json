@@ -32511,7 +32511,28 @@
       "transliteration": "Har ni några kakor kvar?",
       "category": "Coffee Shop",
       "generated_at": "2026-12-24T06:25:06.130747"
+    },
+    {
+      "english": "I’m feeling great, like, really good.",
+      "swedish": "Jag mår riktigt bra, faktiskt.",
+      "transliteration": "Ya moar riik-tigt bra, fak-tiskt",
+      "category": "Emotions",
+      "generated_at": "2026-12-24T15:46:16.433513"
+    },
+    {
+      "english": "I feel relieved, that’s such a win.",
+      "swedish": "Jag är lättad, äntligen.",
+      "transliteration": "Ya är lätt-ad, änt-eli-gen",
+      "category": "Emotions",
+      "generated_at": "2026-12-24T15:46:16.433526"
+    },
+    {
+      "english": "I’m a bit sad today, for no reason.",
+      "swedish": "Jag är lite ledsen idag, utan anledning.",
+      "transliteration": "Ya är lite leds-en i-da-g, utan an-led-ning",
+      "category": "Emotions",
+      "generated_at": "2026-12-24T15:46:16.433528"
     }
   ],
-  "last_updated": "2026-12-24T06:25:06.130748"
+  "last_updated": "2026-12-24T15:46:16.433530"
 }
