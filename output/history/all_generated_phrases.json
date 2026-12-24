@@ -32490,7 +32490,28 @@
       "transliteration": "Hål de enkelt, just nu",
       "category": "Inner Peace",
       "generated_at": "2026-12-23T21:25:50.724468"
+    },
+    {
+      "english": "Hi, I’d like to order something, please.",
+      "swedish": "Hej, jag vill beställa något, tack.",
+      "transliteration": "Hej, jag vill beställa nåt, tack.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-24T06:25:06.130731"
+    },
+    {
+      "english": "What’s good here today?",
+      "swedish": "Vad är gott här idag?",
+      "transliteration": "Va är gott här idag?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-24T06:25:06.130746"
+    },
+    {
+      "english": "Do you have any pastries left?",
+      "swedish": "Har ni några kakor kvar?",
+      "transliteration": "Har ni några kakor kvar?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-24T06:25:06.130747"
     }
   ],
-  "last_updated": "2026-12-23T21:25:50.724470"
+  "last_updated": "2026-12-24T06:25:06.130748"
 }
