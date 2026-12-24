@@ -32532,7 +32532,28 @@
       "transliteration": "Ya är lite leds-en i-da-g, utan an-led-ning",
       "category": "Emotions",
       "generated_at": "2026-12-24T15:46:16.433528"
+    },
+    {
+      "english": "I’m feeling tired today, I can’t focus.",
+      "swedish": "Jag är trött idag, jag orkar inte.",
+      "transliteration": "Jai är trött i dag, jag orkar inte.",
+      "category": "Health",
+      "generated_at": "2026-12-24T21:22:54.573291"
+    },
+    {
+      "english": "My stomach feels off, I need water.",
+      "swedish": "Min mage känns konstig, jag behöver vatten.",
+      "transliteration": "Min mägge känns konstig, jag behöver vatten.",
+      "category": "Health",
+      "generated_at": "2026-12-24T21:22:54.573308"
+    },
+    {
+      "english": "I have a runny nose, it’s annoying.",
+      "swedish": "Jag har snuva, det är så jobbigt.",
+      "transliteration": "Jai har snuva, det är så jobbigt.",
+      "category": "Health",
+      "generated_at": "2026-12-24T21:22:54.573310"
     }
   ],
-  "last_updated": "2026-12-24T15:46:16.433530"
+  "last_updated": "2026-12-24T21:22:54.573312"
 }
