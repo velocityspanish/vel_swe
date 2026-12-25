@@ -32574,7 +32574,28 @@
       "transliteration": "ANVÄND KOR-ta ord, FORT-sätt ba-ra.",
       "category": "Success",
       "generated_at": "2026-12-25T06:28:34.883084"
+    },
+    {
+      "english": "I’ll take one water, please.",
+      "swedish": "Jag tar ett vatten, tack.",
+      "transliteration": "Jag tar ett VA-ten, tack.",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T15:49:19.064459"
+    },
+    {
+      "english": "Give me two tickets, please.",
+      "swedish": "Jag vill ha två biljetter, tack.",
+      "transliteration": "Jag vill ha två BI-ljet-ter, tack.",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T15:49:19.064475"
+    },
+    {
+      "english": "Can I have three coffees to go?",
+      "swedish": "Får jag tre kaffe att ta med?",
+      "transliteration": "Får jag tre KA-fe att ta med?",
+      "category": "Numbers",
+      "generated_at": "2026-12-25T15:49:19.064477"
     }
   ],
-  "last_updated": "2026-12-25T06:28:34.883086"
+  "last_updated": "2026-12-25T15:49:19.064479"
 }
