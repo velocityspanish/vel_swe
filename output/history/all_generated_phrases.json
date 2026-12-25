@@ -32553,7 +32553,28 @@
       "transliteration": "Jai har snuva, det är så jobbigt.",
       "category": "Health",
       "generated_at": "2026-12-24T21:22:54.573310"
+    },
+    {
+      "english": "Slow down, listen to the rhythm.",
+      "swedish": "Lugna ner dig, lyssna på rytmen.",
+      "transliteration": "LU-gna neR dig, LIS-sa på RYt-men.",
+      "category": "Success",
+      "generated_at": "2026-12-25T06:28:34.883069"
+    },
+    {
+      "english": "Smile, then try again right away.",
+      "swedish": "Le, och försök igen direkt.",
+      "transliteration": "Le, och FÖR-sök i-gen DI-rekt.",
+      "category": "Success",
+      "generated_at": "2026-12-25T06:28:34.883082"
+    },
+    {
+      "english": "Use short words, keep it moving.",
+      "swedish": "Använd korta ord, fortsätt bara.",
+      "transliteration": "ANVÄND KOR-ta ord, FORT-sätt ba-ra.",
+      "category": "Success",
+      "generated_at": "2026-12-25T06:28:34.883084"
     }
   ],
-  "last_updated": "2026-12-24T21:22:54.573312"
+  "last_updated": "2026-12-25T06:28:34.883086"
 }
