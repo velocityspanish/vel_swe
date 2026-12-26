@@ -32658,7 +32658,28 @@
       "transliteration": "Det är okej, så kan det bli.",
       "category": "Kindness",
       "generated_at": "2026-12-26T15:00:57.892033"
+    },
+    {
+      "english": "I can wait, and that’s okay.",
+      "swedish": "Jag kan vänta, och det är okej.",
+      "transliteration": "Ja kan veynta, och det är okej",
+      "category": "Patience",
+      "generated_at": "2026-12-26T20:14:34.647857"
+    },
+    {
+      "english": "No stress, I’ll handle it later.",
+      "swedish": "Ingen stress, jag tar det senare.",
+      "transliteration": "Ingen stress, ja tar det senare",
+      "category": "Patience",
+      "generated_at": "2026-12-26T20:14:34.647871"
+    },
+    {
+      "english": "Stay calm, it’ll sort itself out.",
+      "swedish": "Var lugn, det löser sig.",
+      "transliteration": "Var lugn, det löser sig",
+      "category": "Patience",
+      "generated_at": "2026-12-26T20:14:34.647872"
     }
   ],
-  "last_updated": "2026-12-26T15:00:57.892035"
+  "last_updated": "2026-12-26T20:14:34.647874"
 }
