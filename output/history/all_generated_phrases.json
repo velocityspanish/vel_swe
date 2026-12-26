@@ -32637,7 +32637,28 @@
       "transliteration": "Pappa, kan du hjälpa mig en stund?",
       "category": "Family",
       "generated_at": "2026-12-26T06:14:55.926553"
+    },
+    {
+      "english": "I’m listening, take it easy.",
+      "swedish": "Jag lyssnar, ta det lugnt.",
+      "transliteration": "Ja lyssnar, ta det lugnt.",
+      "category": "Kindness",
+      "generated_at": "2026-12-26T15:00:57.892005"
+    },
+    {
+      "english": "No stress, vi hinner sen.",
+      "swedish": "Ingen stress, vi hinner sen.",
+      "transliteration": "Ingen stress, vi hinner sen.",
+      "category": "Kindness",
+      "generated_at": "2026-12-26T15:00:57.892019"
+    },
+    {
+      "english": "That’s okay, det händer.",
+      "swedish": "Det är okej, så kan det bli.",
+      "transliteration": "Det är okej, så kan det bli.",
+      "category": "Kindness",
+      "generated_at": "2026-12-26T15:00:57.892033"
     }
   ],
-  "last_updated": "2026-12-26T06:14:55.926555"
+  "last_updated": "2026-12-26T15:00:57.892035"
 }
