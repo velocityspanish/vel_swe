@@ -32679,7 +32679,28 @@
       "transliteration": "Var lugn, det löser sig",
       "category": "Patience",
       "generated_at": "2026-12-26T20:14:34.647872"
+    },
+    {
+      "english": "Looks like snow later today.",
+      "swedish": "Det verkar som snö senare idag.",
+      "transliteration": "Det verkar som snö senare idag.",
+      "category": "Weather",
+      "generated_at": "2026-12-27T06:01:33.027305"
+    },
+    {
+      "english": "The sky is getting darker fast.",
+      "swedish": "Himlen blir mörkare snabbt.",
+      "transliteration": "Himlen blir mörkare snabbt.",
+      "category": "Weather",
+      "generated_at": "2026-12-27T06:01:33.027317"
+    },
+    {
+      "english": "I think we’ll get a shower.",
+      "swedish": "Jag tror det kommer en skur.",
+      "transliteration": "Jag tror det kommer en skur.",
+      "category": "Weather",
+      "generated_at": "2026-12-27T06:01:33.027319"
     }
   ],
-  "last_updated": "2026-12-26T20:14:34.647874"
+  "last_updated": "2026-12-27T06:01:33.027321"
 }
