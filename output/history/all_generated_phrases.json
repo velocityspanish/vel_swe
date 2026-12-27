@@ -32700,7 +32700,28 @@
       "transliteration": "Jag tror det kommer en skur.",
       "category": "Weather",
       "generated_at": "2026-12-27T06:01:33.027319"
+    },
+    {
+      "english": "Say it once, then try a better one.",
+      "swedish": "Säg det en gång, försök lite bättre.",
+      "transliteration": "Säj de(t) en gång, för-sök lite bätt-re.",
+      "category": "Purpose",
+      "generated_at": "2026-12-27T15:26:36.210591"
+    },
+    {
+      "english": "Mess up, but keep going anyway.",
+      "swedish": "Gör fel, men fortsätt ändå.",
+      "transliteration": "Gör fel, men fort-sätt än-då.",
+      "category": "Purpose",
+      "generated_at": "2026-12-27T15:26:36.210605"
+    },
+    {
+      "english": "Listen carefully, then repeat after me.",
+      "swedish": "Lyssna noga, sen upprepa efter mig.",
+      "transliteration": "Lys-sna no-ga, sen upp-re-pa ef-ter mejg.",
+      "category": "Purpose",
+      "generated_at": "2026-12-27T15:26:36.210607"
     }
   ],
-  "last_updated": "2026-12-27T06:01:33.027321"
+  "last_updated": "2026-12-27T15:26:36.210610"
 }
