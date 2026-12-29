@@ -32826,7 +32826,28 @@
       "transliteration": "Fortsätt framåt, och sväng sedan vänster.",
       "category": "Directions",
       "generated_at": "2026-12-29T07:25:31.768439"
+    },
+    {
+      "english": "Good morning, let's get started.",
+      "swedish": "God morgon, vi kör igång.",
+      "transliteration": "God morgon, vi kör igång.",
+      "category": "Work",
+      "generated_at": "2026-12-29T16:38:12.003429"
+    },
+    {
+      "english": "I’ll send it to you shortly.",
+      "swedish": "Jag skickar det till dig snart.",
+      "transliteration": "Ja skickar de[t] till dig snaRt.",
+      "category": "Work",
+      "generated_at": "2026-12-29T16:38:12.003441"
+    },
+    {
+      "english": "Can we sync for five minutes?",
+      "swedish": "Kan vi stämma av i fem minuter?",
+      "transliteration": "Kan vi stämma av i fem minu-ter?",
+      "category": "Work",
+      "generated_at": "2026-12-29T16:38:12.003454"
     }
   ],
-  "last_updated": "2026-12-29T07:25:31.768441"
+  "last_updated": "2026-12-29T16:38:12.003457"
 }
