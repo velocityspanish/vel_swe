@@ -32805,7 +32805,28 @@
       "transliteration": "Vad kul att se dig igen, hur mår du?",
       "category": "Introductions",
       "generated_at": "2026-12-29T01:13:55.588341"
+    },
+    {
+      "english": "Walk ahead, then turn right at the lights.",
+      "swedish": "Gå rakt fram, sväng höger vid ljusen.",
+      "transliteration": "Gå rakt fram, sväng höger vid ljusen.",
+      "category": "Directions",
+      "generated_at": "2026-12-29T07:25:31.768420"
+    },
+    {
+      "english": "At the roundabout, take the second exit.",
+      "swedish": "Vid rondellen, ta andra avfarten.",
+      "transliteration": "Vid rondellen, ta andra avfarten.",
+      "category": "Directions",
+      "generated_at": "2026-12-29T07:25:31.768436"
+    },
+    {
+      "english": "Continue forward, and then turn left.",
+      "swedish": "Fortsätt framåt, och sväng sedan vänster.",
+      "transliteration": "Fortsätt framåt, och sväng sedan vänster.",
+      "category": "Directions",
+      "generated_at": "2026-12-29T07:25:31.768439"
     }
   ],
-  "last_updated": "2026-12-29T01:13:55.588343"
+  "last_updated": "2026-12-29T07:25:31.768441"
 }
