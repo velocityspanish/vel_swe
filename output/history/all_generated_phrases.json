@@ -32784,7 +32784,28 @@
       "transliteration": "Räkna till tre, känn di-na föt-ter.",
       "category": "Balance",
       "generated_at": "2026-12-28T19:13:16.330822"
+    },
+    {
+      "english": "Hi, I’m new here, nice to meet you.",
+      "swedish": "Hej, jag är ny här, trevligt att ses.",
+      "transliteration": "Hej, jag är ny här, trevligt att ses.",
+      "category": "Introductions",
+      "generated_at": "2026-12-29T01:13:55.588327"
+    },
+    {
+      "english": "Hey, I’m learning Swedish—can we chat?",
+      "swedish": "Tjena, jag lär mig svenska, kan vi prata?",
+      "transliteration": "Tjena, jag lär mig svenska, kan vi prata?",
+      "category": "Introductions",
+      "generated_at": "2026-12-29T01:13:55.588339"
+    },
+    {
+      "english": "Good to see you again, how are you?",
+      "swedish": "Vad kul att se dig igen, hur mår du?",
+      "transliteration": "Vad kul att se dig igen, hur mår du?",
+      "category": "Introductions",
+      "generated_at": "2026-12-29T01:13:55.588341"
     }
   ],
-  "last_updated": "2026-12-28T19:13:16.330823"
+  "last_updated": "2026-12-29T01:13:55.588343"
 }
