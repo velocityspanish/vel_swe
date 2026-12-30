@@ -32910,7 +32910,28 @@
       "transliteration": "Fortsätt, även när det känns tungt",
       "category": "Strength",
       "generated_at": "2026-12-30T16:16:39.472525"
+    },
+    {
+      "english": "It’s five past six, actually.",
+      "swedish": "Det är fem över sex, faktiskt.",
+      "transliteration": "Det ä fem över sex, faktiskt.",
+      "category": "Time",
+      "generated_at": "2026-12-30T22:38:43.339317"
+    },
+    {
+      "english": "The clock says nine forty.",
+      "swedish": "Klockan är nio fyrtio.",
+      "transliteration": "Klockan är nio fyrtio.",
+      "category": "Time",
+      "generated_at": "2026-12-30T22:38:43.339328"
+    },
+    {
+      "english": "We’re a bit late, it’s 7:12.",
+      "swedish": "Vi är lite sena, den är sju tolv.",
+      "transliteration": "Vi är lite sena, den är sju tolv.",
+      "category": "Time",
+      "generated_at": "2026-12-30T22:38:43.339329"
     }
   ],
-  "last_updated": "2026-12-30T16:16:39.472527"
+  "last_updated": "2026-12-30T22:38:43.339331"
 }
