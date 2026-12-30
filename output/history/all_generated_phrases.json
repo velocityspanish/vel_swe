@@ -32868,7 +32868,28 @@
       "transliteration": "Slepp ner axlarna lite",
       "category": "Mindfulness",
       "generated_at": "2026-12-29T22:18:11.929232"
+    },
+    {
+      "english": "Hi, I’m just browsing, thanks.",
+      "swedish": "Hej, jag bara tittar, tack.",
+      "transliteration": "Hej, jag bara titar, tack.",
+      "category": "Shopping",
+      "generated_at": "2026-12-30T06:50:55.165506"
+    },
+    {
+      "english": "Can I try this on here?",
+      "swedish": "Kan jag prova den här?",
+      "transliteration": "Kan jag prova den här?",
+      "category": "Shopping",
+      "generated_at": "2026-12-30T06:50:55.165523"
+    },
+    {
+      "english": "Do you have it in black?",
+      "swedish": "Finns den i svart?",
+      "transliteration": "Finns den i svart?",
+      "category": "Shopping",
+      "generated_at": "2026-12-30T06:50:55.165526"
     }
   ],
-  "last_updated": "2026-12-29T22:18:11.929234"
+  "last_updated": "2026-12-30T06:50:55.165528"
 }
