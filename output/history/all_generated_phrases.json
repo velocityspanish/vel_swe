@@ -32931,7 +32931,28 @@
       "transliteration": "Vi är lite sena, den är sju tolv.",
       "category": "Time",
       "generated_at": "2026-12-30T22:38:43.339329"
+    },
+    {
+      "english": "I’ll speak, even if I hesitate.",
+      "swedish": "Jag säger det, även om jag tvekar.",
+      "transliteration": "Yaya si-ger det, även om jag tve-kar",
+      "category": "Confidence",
+      "generated_at": "2026-12-31T06:51:37.718801"
+    },
+    {
+      "english": "It’s fine, I’ll make it work.",
+      "swedish": "Det är okej, jag får det att funka.",
+      "transliteration": "Det är o-kej, jag får det att fun-ka",
+      "category": "Confidence",
+      "generated_at": "2026-12-31T06:51:37.718815"
+    },
+    {
+      "english": "Breathe once, then continue.",
+      "swedish": "Andas en gång, sen kör vi vidare.",
+      "transliteration": "An-das en gång, sen kör vi vida-re",
+      "category": "Confidence",
+      "generated_at": "2026-12-31T06:51:37.718817"
     }
   ],
-  "last_updated": "2026-12-30T22:38:43.339331"
+  "last_updated": "2026-12-31T06:51:37.718819"
 }
