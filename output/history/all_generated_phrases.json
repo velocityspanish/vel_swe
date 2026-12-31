@@ -32952,7 +32952,28 @@
       "transliteration": "An-das en gång, sen kör vi vida-re",
       "category": "Confidence",
       "generated_at": "2026-12-31T06:51:37.718817"
+    },
+    {
+      "english": "Happiness comes when I stop rushing.",
+      "swedish": "Glädjen kommer när jag slutar stressa.",
+      "transliteration": "Gljädjen kommer när ja slutar stressa",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T16:30:48.036716"
+    },
+    {
+      "english": "I let myself feel it, right now.",
+      "swedish": "Jag tillåter mig att känna det, nu.",
+      "transliteration": "Ja tillåter mig att känna de, nu",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T16:30:48.036728"
+    },
+    {
+      "english": "I notice the little good things.",
+      "swedish": "Jag ser de små bra sakerna.",
+      "transliteration": "Ja ser de små bra sakerna",
+      "category": "Happiness",
+      "generated_at": "2026-12-31T16:30:48.036729"
     }
   ],
-  "last_updated": "2026-12-31T06:51:37.718819"
+  "last_updated": "2026-12-31T16:30:48.036731"
 }
