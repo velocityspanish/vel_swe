@@ -32994,7 +32994,28 @@
       "transliteration": "Ta det i din takt, jag är här",
       "category": "Love",
       "generated_at": "2026-12-31T21:59:58.677993"
+    },
+    {
+      "english": "Good to see you, what’s new?",
+      "swedish": "Kul att ses, vad händer?",
+      "transliteration": "Kul att ses, va händer?",
+      "category": "Small Talk",
+      "generated_at": "2027-01-01T07:16:16.376590"
+    },
+    {
+      "english": "How are things with you today?",
+      "swedish": "Hur är läget med dig idag?",
+      "transliteration": "Hur är läget med dig ida?",
+      "category": "Small Talk",
+      "generated_at": "2027-01-01T07:16:16.376603"
+    },
+    {
+      "english": "Pretty good here, thanks for asking.",
+      "swedish": "Helt okej här, tack som frågar.",
+      "transliteration": "Helt okej här, tack som frågar",
+      "category": "Small Talk",
+      "generated_at": "2027-01-01T07:16:16.376606"
     }
   ],
-  "last_updated": "2026-12-31T21:59:58.677995"
+  "last_updated": "2027-01-01T07:16:16.376608"
 }
