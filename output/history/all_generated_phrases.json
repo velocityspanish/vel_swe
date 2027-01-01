@@ -33015,7 +33015,28 @@
       "transliteration": "Helt okej här, tack som frågar",
       "category": "Small Talk",
       "generated_at": "2027-01-01T07:16:16.376606"
+    },
+    {
+      "english": "I’ve got you, always, okay?",
+      "swedish": "Jag finns här för dig, okej?",
+      "transliteration": "Ja finns här för dig, okej",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T16:48:04.806981"
+    },
+    {
+      "english": "Call me when you need to.",
+      "swedish": "Ring mig när du behöver.",
+      "transliteration": "Ring mig när du behöver",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T16:48:04.806992"
+    },
+    {
+      "english": "We’ll figure it out together.",
+      "swedish": "Vi löser det tillsammans.",
+      "transliteration": "Vi löser det tillsammans",
+      "category": "Friendship",
+      "generated_at": "2027-01-01T16:48:04.806995"
     }
   ],
-  "last_updated": "2027-01-01T07:16:16.376608"
+  "last_updated": "2027-01-01T16:48:04.806997"
 }
