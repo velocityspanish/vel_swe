@@ -33036,7 +33036,28 @@
       "transliteration": "Vi löser det tillsammans",
       "category": "Friendship",
       "generated_at": "2027-01-01T16:48:04.806995"
+    },
+    {
+      "english": "I’ll keep going, even when it’s annoying.",
+      "swedish": "Jag fortsätter, även när det är jobbigt.",
+      "transliteration": "Ja fortsätter, även när det är jobbigt",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T22:22:46.683612"
+    },
+    {
+      "english": "One try now, better tomorrow, promise.",
+      "swedish": "Ett försök nu, bättre i morgon, lovar.",
+      "transliteration": "Ett försök nu, bättrei morgon, lovar",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T22:22:46.683628"
+    },
+    {
+      "english": "I miss a step, I just continue.",
+      "swedish": "Jag missar ett steg, men jag fortsätter.",
+      "transliteration": "Ja missar ett steg, men jag fortsätter",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T22:22:46.683630"
     }
   ],
-  "last_updated": "2027-01-01T16:48:04.806997"
+  "last_updated": "2027-01-01T22:22:46.683632"
 }
